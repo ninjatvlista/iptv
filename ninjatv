@@ -2,18 +2,12 @@
 https://cdn.kift.live/live/luchy_zone/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1,Invasiva Media
 https://tv-omega-nine.vercel.app/hls/live.m3u8
-#EXTINF:-1,Magic Kids TV
-https://live20.bozztv.com/giatv/giatv-magicplus/magicplus/chunks.m3u8
-#EXTINF:-1,Jetix
-https://app.viloud.tv/hls/channel/14f9517f36166600c79487cef1ab4d0b.m3u8
 #EXTINF:-1,Magic Kids
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+#EXTINF:-1,Geekdot
+https://stream.ichibantv.com:3764/hybrid/play.m3u
 #EXTINF:-1, Retro Mágico
 https://183.bozztv.com/giatv/giatv-retromagicochnl/retromagicochnl/chunks.m3u8
-#EXTINF:-1,Canal Familia HD VEN
-https://lbgo.bozztv.com/ssh101/ssh101/canalfamiliahdv/chunks.m3u8?lb_backend_hint=6
-#EXTINF:-1,Laika Mágica FM
-https://stream.zeno.fm/24jwh086tczvv.m3u
 #EXTINF:-1,Primired
 https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1,ENT Channel
@@ -26,58 +20,20 @@ https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w368340376.m3u8
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
 #EXTINF:-1,GenTV Brasil
 https://video01.brascast.com/gen3348/gen3348/playlist.m3u8?hls_ctx=r9qs0r53
-#EXTINF:-1,Teleanimemania LA
-https://live20.bozztv.com/giatvplayout7/giatv-210634/playlist.m3u8
 #EXTINF:-1,CN City
 https://envivo.cncity.live/hls/envivo.m3u8
 #EXTINF:-1,NickOnline Brasil
 https://x1co.com.br/hls/0/stream.m3u8
-#EXTINF:-1,Anime Station
-https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/chunks.m3u8
-#EXTINF:-1,Dreiko TV
-https://rtv.fullhd-streaming.com:19360/dreikotv/dreikotv.m3u8
 #EXTINF:-1,Extrema TV Kids
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/chunklist_w29190494.m3u8
-#EXTINF:-1,Goku TV
-https://live20.bozztv.com/giatv/giatv-dball/dball/chunks.m3u8
-#EXTINF:-1,Los Simpsons
-https://live20.bozztv.com/akamaissh101/ssh101/simptestnews/chunks.m3u8
-#EXTINF:-1,Taltal Anime
-https://live20.bozztv.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/chunks.m3u8
-#EXTINF:-1,Taltal TV
-https://live20.bozztv.com/giatv/giatv-TALTALTVHD/TALTALTVHD/chunks.m3u8
-#EXTINF:-1,Casa Grande TV
-https://live20.bozztv.com/giatv/giatv-cgtveplus/cgtveplus/playlist.m3u8
-#EXTINF:-1,Wow Movies
-https://live20.bozztv.com/giatv/giatv-wowmovies/wowmovies/playlist.m3u8
-#EXTINF:-1,Animestation
-https://stmv4.voxtvhd.com.br/tv101/tv101/playlist.m3u8
-#EXTINF:-1,Dragon Ball Super
-https://live20.bozztv.com/akamaissh101/ssh101/dbsuperlat/chunks.m3u8
 #EXTINF:-1,Locomotion
 http://51.222.85.85:81/hls/loco/index.m3u8
-#EXTINF:-1,Toonami TV
-https://live20.bozztv.com/giatv/giatv-ToonamiTV/ToonamiTV/playlist.m3u8
-#EXTINF:-1,Anime Visión
-https://jmp2.uk/stvp-ES300029LP
-#EXTINF:-1,Anime Visión Classics
-https://d82pyvmcw2kdc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-swfivzrzwamaq/e0d6c4e2-b36a-4838-a711-4b512160877e/0.m3u8
 #EXTINF:-1,Neo TV Digital
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 #EXTINF:-1,Next HD
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
-#EXTINF:-1,Canal LMS
-https://live20.bozztv.com/akamaissh101/ssh101/canallms/chunks.m3u8
-#EXTINF:-1,Canal 2 Quellón
-https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/tvquellon/livestream1/chunks.m3u8?nimblesessionid=361380535
-#EXTINF:-1,Geekdot
-https://stream.ichibantv.com:3764/hybrid/play.m3u8
-#EXTINF:-1,Dreiko TV
-https://rtv.fullhd-streaming.com:19360/dreikotv/dreikotv.m3u8
 #EXTINF:-1,Wording Brasil
 https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8
-#EXTINF:-1,UCV Televisión
-https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/ucvtv2/livestream2/chunks.m3u8?nimblesessionid=614491020
 #EXTINF:-1,TotalMusic
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1,TotalMusic 80's
@@ -92,73 +48,29 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/t
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 #EXTINF:-1,Voice Over Radio
 https://tvservices.fullhd-streaming.com:3941/multi_web/play_720.m3u8
-#EXTINF:-1,Energeek Fan
-https://backend.energeek.cl/webtv/egfanweb/tracks-v1a1/mono.ts.m3u8?token=dEmoweBeneRGEek2025
-#EXTINF:-1,Energeek Retro
-https://backend.energeek.cl/webtv/egretroweb/tracks-v1a1/mono.ts.m3u8?token=dEmoweBeneRGEek2025
-#EXTINF:-1,Energeek Radio
-https://backend.energeek.cl/webtv/egradioweb/tracks-v1a1/mono.ts.m3u8?token=dEmoweBeneRGEek2025
-#EXTINF:-1,MAX Anime
-https://streamlov.alsolnet.com/maxanime/live/chunklist_w1189474574.m3u8
-#EXTINF:-1,Pride TV
-https://backend.energeek.cl/webtv/pridetvweb/tracks-v1a1/mono.ts.m3u8?token=dem0pRideTVweb
 #EXTINF:-1,TL+
 https://cdn.global.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,Lanco Televisión
-https://5e3483cba9114.streamlock.net/hfvhxfwxjm/hfvhxfwxjm/chunklist_w227652854.m3u8
 #EXTINF:-1,VCONLINE
 https://panel.tvstream.cl:1936/8024/8024/chunklist_w392048589.m3u8
 #EXTINF:-1,TVO San Vicente
 https://5ff3d9babae13.streamlock.net/8014/8014/chunklist_w1208720598.m3u8
-#EXTINF:-1,Sur TV
-https://jireh-1-hls-video-br-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/surtv/surtv.smil/surtv/livestream0/chunks.m3u8?dpssid=b2359359912695fb95c4f7e8&sid=ba5t1l1xb21644013962695fb95c4f7e6&ndvc=1
-#EXTINF:-1,TVM
-https://stream.skarnetchile.com:19360/canaltvm/canaltvm.m3u8
-#EXTINF:-1,Suyar Televisión
-https://signal.suyaitv.cl/live/36/playlist.m3u8?username=ZZNeotvCL&password=Ae2mWShURN
-#EXTINF:-1,VideoHit
-https://cdn.global.elektamedia.com/live/c7eds/VideoHit/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1,Fantasia TV
 https://v2.tustreaming.cl/fantasiatv/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Maulevisión
 https://v2.tustreaming.cl/maulevisiontv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Ruidos TV
-https://stream.skarnetchile.com:19360/ruidostv/ruidostv.m3u8
 #EXTINF:-1,Paréntesis TV
 https://freya.mivideo.pro/parentesistv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Caracola TV
-https://wifispeed.trapemn.tv:1936/comunales/caracola-tv/chunks.m3u8?nimblesessionid=255110535
 #EXTINF:-1,Visión Plus TV
 https://5ff3d9babae13.streamlock.net/jwagpqxehu/jwagpqxehu/chunklist_w1676277447.m3u8
 #EXTINF:-1,Canal 5 del Pueblo
 https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8?hls_ctx=k05993x2
-#EXTINF:-1,Emanuel7 TV
-https://stmv6.voxtvhd.com.br/emanueltv/emanueltv/playlist.m3u8?hls_ctx=602t83oq
-#EXTINF:-1,LRP Televisión
-https://v2.tustreaming.cl/lrp/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Sicardi TV
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
-#EXTINF:-1,Umag 2
-https://tls-cl.cdnz.cl/umag2/live/chunklist_w1099466379.m3u8
-#EXTINF:-1,Planeta TV
-https://tls-cl.cdnz.cl/planetatv/live/chunklist_w1853167127.m3u8
 #EXTINF:-1,Canal 2 San Antonio
 https://unlimited1-cl-isp.dps.live/canal2/canal2.smil/canal2/livestream1/chunks.m3u8?nimblesessionid=361422480
 #EXTINF:-1,Telemax México
 https://s5.mexside.net:1936/telemax/telemax/chunklist_w1447278183.m3u8
-#EXTINF:-1,La Granja TV
-https://oracle.streaminghd.cl/8126/8126/chunklist_w577614716.m3u8
 #EXTINF:-1,Pichilemu TV
 https://5ff3d9babae13.streamlock.net/8028/8028/chunklist_w1379860450.m3u8
-#EXTINF:-1,SuperSonika FM
-https://unlimited2-cl-isp.dps.live/supersonikatv/supersonikatv.smil/supersonikatv/livestream1/chunks.m3u8?nimblesessionid=614478383
-#EXTINF:-1,Santa Maria TV
-https://unlimited1-cl-isp.dps.live/smtv/smtv.smil/smtv/livestream1/chunks.m3u8?nimblesessionid=361442609
-#EXTINF:-1,NET TV
-https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/nettv/livestream1/chunks.m3u8?nimblesessionid=361446007
-#EXTINF:-1,Estación TV
-https://v4.tustreaming.cl/limachemovil/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,UCV 2
-https://unlimited1-cl-isp.dps.live/ucvtveventos/ucvtveventos.smil/ucvtveventos/livestream1/chunks.m3u8?nimblesessionid=361457641
 #EXTINF:-1,America TV Chile
 https://v2.tustreaming.cl/radioamericatv/tracks-v1a1/mono.m3u8
